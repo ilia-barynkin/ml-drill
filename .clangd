@@ -1,0 +1,4 @@
+CompileFlags:
+  CompilationDatabase: build
+  Compiler: g++
+  Add: [-std=c++26]
